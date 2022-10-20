@@ -28,7 +28,7 @@
 **Changed**
 * URLs
 
-## 1.3.0, 1.3.1
+## 1.3.0 & 1.3.1
 **Added**
 * Compact Display
 * Volume Control
