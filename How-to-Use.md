@@ -10,3 +10,8 @@
 3. Play whatever you want to listen, Now you can control audio through this popup window.
 
 ![image](https://user-images.githubusercontent.com/24929259/196865617-90e969c7-bdc0-4b88-b12f-0c3398f17594.png)
+
+## Instruction
+![image](https://user-images.githubusercontent.com/24929259/196867120-1b6cb192-4fcc-4f3e-9352-02b034efe870.png)
+
+## Settings
