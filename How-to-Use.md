@@ -7,7 +7,7 @@
 
 ![image](https://user-images.githubusercontent.com/24929259/196865424-e855d559-baab-4546-b4d6-57c5eebf02a6.png)
 
-3. Play whatever you want to listen, Now you can control audio through this popup window.
+3. Play whatever you want, Now you can control audio through this popup window.
 
 ![image](https://user-images.githubusercontent.com/24929259/196865617-90e969c7-bdc0-4b88-b12f-0c3398f17594.png)
 
