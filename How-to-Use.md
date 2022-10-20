@@ -12,6 +12,6 @@
 ![image](https://user-images.githubusercontent.com/24929259/196865617-90e969c7-bdc0-4b88-b12f-0c3398f17594.png)
 
 ## Instruction
-![image](https://user-images.githubusercontent.com/24929259/196867120-1b6cb192-4fcc-4f3e-9352-02b034efe870.png)
+![image](https://user-images.githubusercontent.com/24929259/196868809-31518135-cd47-45ce-bac3-218e5183f9d7.png)
+![image](https://user-images.githubusercontent.com/24929259/196868725-f14197d1-e09f-4a06-9beb-88bd31a85614.png)
 
-## Settings
