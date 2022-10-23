@@ -1,5 +1,5 @@
 ## 1.3.4
-Replaced almost every code to experience better performance.
+Replaced & improved fundamental part of the code.
 
 ## 1.3.3 (Unpublished)
 **Added**
