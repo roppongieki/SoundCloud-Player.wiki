@@ -6,6 +6,9 @@
 > 3-2. [Introduction](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#instruction)
 4. [Feedback Form](https://github.com/S4WA/soundcloud-player/wiki/Feedback-Form)
 5. [Keyboard Shortcuts](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet)
+> 5-1. [Shortcuts In The Chrome Windows](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#in-the-chrome-windows)
+
+> 5-1. [Shortcuts In The Extension Page](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#inside-of-the-extension-window)
 6. [For Streamers and Gamers](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers)
 > 6-1. [Capture Compact Display of The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-the-main-page-with-compact-display)
 
