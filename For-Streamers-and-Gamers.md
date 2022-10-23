@@ -1,4 +1,14 @@
-If you want to capture your _**'now playing'**_ on _**OBS**_ or _**other streaming software**_
+This is for the people who want to capture their _**'now playing'**_ on _**OBS**_ or _**other streaming software**_
+
+# Notes for both way
+## 1. Notes
+* _**Press [CMD(CTRL) + R] on the pop out window, If it's bugging**_
+* **Shortcuts works in both page.**
+
+## 2. Known Issue
+* You have to keep showing the window otherwise the text scrolling animation pauses. (**= Can't minimize**)
+
+***
 
 # Capture Compact Display on The Main Page
 ## 1. Install the extension from [Chrome Webstore Page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
@@ -58,10 +68,3 @@ Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``170
 
 ## 4. Complete
 ![image](https://user-images.githubusercontent.com/24929259/197402813-a0ab97eb-67d2-4f4a-8587-91209cba6c5b.png)
-
-_**Press [CMD(CTRL) + R] on the pop out window, If it's bugging**_
-
-**Shortcuts works in this page too btw.**
-
-## 5. Known Issue
-* You have to keep showing the window otherwise the text scrolling animation pauses. (**= Can't minimize**)
