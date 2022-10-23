@@ -1,4 +1,3 @@
-# FOR STREAMERS/GAMERS!
 If you want to capture your _**'now playing'**_ on _**OBS**_ or _**other streaming software**_
 
 ## 1. Install extension from [chrome webstore page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
