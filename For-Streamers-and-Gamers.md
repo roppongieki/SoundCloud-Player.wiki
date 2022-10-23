@@ -34,3 +34,5 @@ Set X: ``0``, Y: ``30``, Width: ``265``, Height: ``67``.
 ![image](https://user-images.githubusercontent.com/24929259/197392915-c77787b0-9610-4056-83bb-869fa3e87dd1.png)
 
 _**Press [CMD(CTRL) + R] on the pop out window, If its style is bugging or something**_
+
+# Capture the green screen 
