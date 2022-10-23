@@ -8,6 +8,6 @@
 * 1. [Shortcuts In The Chrome Windows](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#in-the-chrome-windows)
 * 2. [Shortcuts In The Extension Page](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#inside-of-the-extension-window)
 6. [For Streamers and Gamers](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers)
-* 1. [Capture Compact Display of The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-the-main-page-with-compact-display)
+* 1. [Capture Compact Display on The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-compact-display-on-the-main-page)
 * 2. [Capture Green Screen](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-the-green-screen)
 7. [Update Log](https://github.com/S4WA/soundcloud-player/wiki/Update-Log)
