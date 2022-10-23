@@ -25,7 +25,7 @@ Set X: ``0``, Y: ``30``, Width: ``265``, Height: ``67``.
 
 ![image](https://user-images.githubusercontent.com/24929259/197400685-0b2a6bb3-2223-43ed-9206-137be9ca1b58.png)
 
-**Resize the window itself.**
+**If relative is enabled, You have to resize the window itself too.**
 
 ![image](https://user-images.githubusercontent.com/24929259/197392823-0854a14c-7724-44b9-933a-901a3dd72007.png)
 
