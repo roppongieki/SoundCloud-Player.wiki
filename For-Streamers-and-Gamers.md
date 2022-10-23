@@ -1,5 +1,6 @@
 If you want to capture your _**'now playing'**_ on _**OBS**_ or _**other streaming software**_
 
+# Capture the Main Page with Compact Display
 ## 1. Install the extension from [Chrome Webstore Page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
 ## 2. Pin the extension & Pop out the window.
 
