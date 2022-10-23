@@ -1,6 +1,15 @@
+# In the Chrome Window(s)
+You can change the shortcut from ```chrome://extensions/shortcuts```
+
+Description | Key
+-- | --
+Open the Popup | [CMD] + [SHIFT] + S
+
+# Inside of the Extension Window
+You can't modify it.
+
 Description | Keys
 -- | --
-Open the Popup(In Chrome Window) | [CMD] + [SHIFT] + S
 Play or Pause | [SPACE]
 Fav/Unfav the Track | L
 Increase Volume | [SHIFT] + [ARROW UP]
