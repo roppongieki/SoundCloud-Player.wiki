@@ -35,6 +35,8 @@ Set X: ``0``, Y: ``30``, Width: ``265``, Height: ``67``.
 
 _**Press [CMD(CTRL) + R] on the pop out window, If its style is bugging or something**_
 
+***
+
 # Capture the green screen 
 ## 1. Pop out the window, Go to Settings page and Click 'Capture Me'
 ![image](https://user-images.githubusercontent.com/24929259/197401925-219ad60a-919a-4f83-aa98-776db46b3b8a.png)
@@ -53,6 +55,11 @@ Then add ``Crop/Pad`` on **'Effect Filters'**.
 
 Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``1700``, Height: ``485``.
 
-## 4. Known Issue
-* You have to keep showing the window to keep the text scrolling animation. (**= Can't minimize**)
-* 
+
+## 4. Complete
+![image](https://user-images.githubusercontent.com/24929259/197402813-a0ab97eb-67d2-4f4a-8587-91209cba6c5b.png)
+
+_**Press [CMD(CTRL) + R] on the pop out window, If it's bugging**_
+
+## 5. Known Issue
+* You have to keep showing the window otherwise the text scrolling animation pauses. (**= Can't minimize**)
