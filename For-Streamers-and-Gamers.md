@@ -61,5 +61,7 @@ Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``170
 
 _**Press [CMD(CTRL) + R] on the pop out window, If it's bugging**_
 
+**Shortcuts works in this page too btw.**
+
 ## 5. Known Issue
 * You have to keep showing the window otherwise the text scrolling animation pauses. (**= Can't minimize**)
