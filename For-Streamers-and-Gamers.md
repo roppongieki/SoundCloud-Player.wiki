@@ -68,3 +68,7 @@ Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``170
 
 ## 4. Complete
 ![image](https://user-images.githubusercontent.com/24929259/197404573-6642c4e9-e0ab-407a-ba00-2be5961663e0.png)
+
+**Q. _Can you change its appearance?_**
+
+**A. _No._**
