@@ -1,6 +1,6 @@
 If you want to capture your _**'now playing'**_ on _**OBS**_ or _**other streaming software**_
 
-## 1. Install extension from [Chrome Webstore Page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
+## 1. Install the extension from [Chrome Webstore Page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
 ## 2. Pin the extension & Pop out the window.
 
 ![image](https://user-images.githubusercontent.com/24929259/197392502-f5966ec5-f455-4f49-a087-b51ea79a3105.png)
