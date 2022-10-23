@@ -1,4 +1,7 @@
-## 1.3.3
+## 1.3.4
+Replaced almost every code to experience better performance.
+
+## 1.3.3 (Unpublished)
 **Added**
 * Fav/Unfav Shortcut
 * Shifting Repeat Shortcut
@@ -28,7 +31,7 @@
 **Changed**
 * URLs
 
-## 1.3.0 & 1.3.1
+## 1.3.0 (Unpublished) & 1.3.1
 **Added**
 * Compact Display
 * Volume Control
