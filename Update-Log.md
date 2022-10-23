@@ -1,7 +1,7 @@
-## 1.3.4
-Replaced & improved the fundamental part of the code.
+# 1.3.4
+Replaced & improved the fundamental part of the code(contents/contents.js, popup/init.js, popup/utils.js, popup/popup.js, popup/settings.js).
 
-## 1.3.3 (Unpublished)
+# 1.3.3 (Unpublished)
 **Added**
 * Fav/Unfav Shortcut
 * Shifting Repeat Shortcut
@@ -18,7 +18,7 @@ Replaced & improved the fundamental part of the code.
 **Changed**
 * Now you can open a new sc tab by clicking audio buttons due to change of artwork function.
 
-## 1.3.2
+# 1.3.2
 
 **Added**
 * Font Size Customization
@@ -31,7 +31,7 @@ Replaced & improved the fundamental part of the code.
 **Changed**
 * URLs
 
-## 1.3.0 (Unpublished) & 1.3.1
+# 1.3.0 (Unpublished) & 1.3.1
 **Added**
 * Compact Display
 * Volume Control
