@@ -1,4 +1,6 @@
 # In the Chrome Window(s)
+Doesn't triggers if you run them in the pop out window.
+
 You can change the shortcut from ```chrome://extensions/shortcuts```
 
 Description | Key
@@ -6,7 +8,7 @@ Description | Key
 Open the Popup | [CMD] + [SHIFT] + S
 
 # Inside of the Extension Window
-You can't modify them, **Nor** run them outside the window.
+You can't change them, **Nor** run them outside of the window.
 
 Description | Keys
 -- | --
