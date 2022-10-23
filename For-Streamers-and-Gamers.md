@@ -49,15 +49,14 @@ _**Press [CMD(CTRL) + R] on the pop out window, If its style is bugging or somet
 
 # Capture the green screen 
 ## 1. Pop out the window, Go to Settings page and Click 'Capture Me'
-![image](https://user-images.githubusercontent.com/24929259/197401925-219ad60a-919a-4f83-aa98-776db46b3b8a.png)
+![image](https://user-images.githubusercontent.com/24929259/197404453-a36b3f1c-03b3-49ce-b7d0-f80ee1298fff.png)
 
 ## 2. Resize its window size
 Keep resizing until you can see the red areas.
+![image](https://user-images.githubusercontent.com/24929259/197404495-2cce42eb-ef23-4af5-a4eb-9e676c0e5c8d.png)
 
-![image](https://user-images.githubusercontent.com/24929259/197402039-84222204-d391-404e-ac33-82a25598165f.png)
-
-## 3. Capture the window(**'[chrome.exe]: SoundCloud Player'**) on OBS & Trimming
-Add a window capture, Select **'[chrome.exe]: SoundCloud Player'** and Open **filters** of it.
+## 3. Capture the window(**'[chrome.exe]: SoundCloud Player Embed'**) on OBS & Trimming
+Add a window capture, Select **'[chrome.exe]: SoundCloud Player Embed'** and Open **filters** of it.
 
 Add ``Chroma Key`` on **'Effect Filters'**.
 
@@ -67,4 +66,4 @@ Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``170
 
 
 ## 4. Complete
-![image](https://user-images.githubusercontent.com/24929259/197402813-a0ab97eb-67d2-4f4a-8587-91209cba6c5b.png)
+![image](https://user-images.githubusercontent.com/24929259/197404573-6642c4e9-e0ab-407a-ba00-2be5961663e0.png)
