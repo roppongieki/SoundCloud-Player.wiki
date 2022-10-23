@@ -10,6 +10,8 @@ Open the Popup | [CMD (_CTRL_)] + [SHIFT] + S
 # Inside of the Extension Window
 You can't change them, **Nor** run them outside of the window.
 
+![image](https://user-images.githubusercontent.com/24929259/197396637-ec049f93-2262-4d86-86c3-e9074808eb3e.png)
+
 Description | Keys
 -- | --
 Play or Pause | [SPACE]
