@@ -19,9 +19,11 @@ Open **filters** for captured 'soundcloud player' **on OBS**.
 
 Add ``Crop/Pad`` on **'Effect Filters'**.
 
-Change **Top: ``30``**, **Right: ``20``**.
+Uncheck **Relative**.
 
-![image](https://user-images.githubusercontent.com/24929259/197392646-7f30debd-60d9-45f3-9117-3329ddcb4a9b.png)
+Set X: ``0``, Y: ``30``, Width: ``265``, Height: ``67``.
+
+![image](https://user-images.githubusercontent.com/24929259/197400685-0b2a6bb3-2223-43ed-9206-137be9ca1b58.png)
 
 **Resize the window itself.**
 
