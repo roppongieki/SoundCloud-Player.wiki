@@ -1,6 +1,6 @@
 Welcome to the soundcloud-player wiki!
 
-1. [Wiki Home (_here_)](https://github.com/S4WA/SoundCloud-Player/wiki)
+1. [Table of Contents (_here_)](https://github.com/S4WA/SoundCloud-Player/wiki/Contents)
 2. [How to Use](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use)
 3. [Feedback Form](https://github.com/S4WA/soundcloud-player/wiki/Feedback-Form)
 4. [Keyboard Shortcuts](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet)
