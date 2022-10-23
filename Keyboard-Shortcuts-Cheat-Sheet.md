@@ -5,7 +5,7 @@ You can change the shortcut from ```chrome://extensions/shortcuts```
 
 Description | Key
 -- | --
-Open the Popup | [CMD (CTRL)] + [SHIFT] + S
+Open the Popup | [CMD (_CTRL_)] + [SHIFT] + S
 
 # Inside of the Extension Window
 You can't change them, **Nor** run them outside of the window.
