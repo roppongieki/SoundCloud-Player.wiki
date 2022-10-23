@@ -6,7 +6,7 @@ Description | Key
 Open the Popup | [CMD] + [SHIFT] + S
 
 # Inside of the Extension Window
-You can't modify it.
+You can't modify them, **Nor** run them outside the window.
 
 Description | Keys
 -- | --
