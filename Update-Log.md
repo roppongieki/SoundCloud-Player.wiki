@@ -2,6 +2,9 @@
 Replaced & improved the fundamental part of the code(contents/contents.js, popup/init.js, popup/utils.js, popup/popup.js, popup/settings.js).
 
 # 1.3.3 (Unpublished)
+[Download 1.3.3.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
+
+
 **Added**
 * Fav/Unfav Shortcut
 * Shifting Repeat Shortcut
