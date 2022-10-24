@@ -9,6 +9,6 @@
 * 2. [Shortcuts In The Extension Page](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#inside-of-the-extension-window)
 6. [For Streamers and Gamers](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers)
 * 1. [Notes](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#notes-for-both-way)
-* 2. [Capture Compact Display of The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-the-main-page-with-compact-display)
-* 3. [Capture Green Screen](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#capture-the-green-screen)
+* 2. [Use Compact Display on The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#using-the-compact-display-on-the-main-page)
+* 3. [Use Green Screen](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#using-the-green-screen-soundcloud-player-embed)
 7. [Update Log](https://github.com/S4WA/soundcloud-player/wiki/Update-Log) (_1.3.0~_)
