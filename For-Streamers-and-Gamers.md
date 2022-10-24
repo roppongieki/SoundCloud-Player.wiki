@@ -4,7 +4,7 @@ This is for the people who want to capture their _**'now playing'**_ on _**OBS**
 ## 1. Notes
 * _**Reload or Press [CMD(CTRL) + R] on the pop out window, If it's bugging**_
 * [**Shortcuts works in both page.**](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#inside-of-the-extension-window)
-* No need extra steps (adding sources on OBS) from next time. Just launch OBS, And pop out the window.
+* No need extra steps (adding sources on OBS) from next time. Just launch OBS and pop out the window.
 
 ## 2. Known Issues
 * You have to keep showing the window otherwise the text scrolling animation pauses. (**= Can't minimize**)
