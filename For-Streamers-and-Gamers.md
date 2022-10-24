@@ -11,7 +11,7 @@ This is for the people who want to capture their _**'now playing'**_ on _**OBS**
 
 ***
 
-# Capture Compact Display on The Main Page
+# Using the Compact Display on the Main Page
 ## 1. Install the extension from [Chrome Webstore Page](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej).
 ## 2. Pin the extension & Pop out the window.
 
@@ -48,7 +48,7 @@ _**Press [CMD(CTRL) + R] on the pop out window, If its style is bugging or somet
 
 ***
 
-# Capture the green screen 
+# Using the green screen (SoundCloud Player Embed)
 ## 1. Pop out the window, Go to Settings page and Click 'Capture Me'
 ![image](https://user-images.githubusercontent.com/24929259/197404453-a36b3f1c-03b3-49ce-b7d0-f80ee1298fff.png)
 
