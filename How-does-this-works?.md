@@ -1,8 +1,6 @@
-## Initial
-The data that Popup.js requested will keep shows to the page.
-![image](https://user-images.githubusercontent.com/24929259/197535422-0492affa-7407-4bc5-8ad9-f22116b03913.png)
+## Initially
+![image](https://user-images.githubusercontent.com/24929259/197542325-d052fb91-7a17-4eb2-9283-f6bc9a71b0db.png)
 
 
-## When user presses the buttons
-![image](https://user-images.githubusercontent.com/24929259/197540693-5c6dea59-c99c-4766-b5b8-dbd68f1d3d4f.png)
-
+## When the user presses the buttons
+![image](https://user-images.githubusercontent.com/24929259/197542833-613ac532-7496-4feb-8053-21f86e6570d5.png)
