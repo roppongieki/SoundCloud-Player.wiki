@@ -1,10 +1,11 @@
 # 1.3.4
-[Download 1.3.4.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.4)
-
 Replaced & improved the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**).`
 
 **Added**
 * Green Screen
+
+**Removed**
+* Share button for Facebook, Tumblr and Email
 
 # 1.3.3 (Unpublished)
 [Download 1.3.3.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
