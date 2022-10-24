@@ -70,17 +70,12 @@ Edit 'Crop/Pad', **Uncheck _'Relative'_**, Set X: ``0``, Y: ``46``, Width: ``170
 ![image](https://user-images.githubusercontent.com/24929259/197404573-6642c4e9-e0ab-407a-ba00-2be5961663e0.png)
 
 ## 5. Note
+Details for embed's appearance
+Still applies | Ignores
+--- | ---
+Custom Font | Custom 'Track Display'
+
 **Q. _Can you change its appearance?_**
 
 **A. _No._**
-
-***
-
-Still applies
-
-* Custom Font
-
-Ignores
-
-* 'Track Display'
 
