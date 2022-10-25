@@ -5,7 +5,7 @@ Replaced & improved the fundamental part of the code(**_`contents/contents.js`, 
 * Green Screen
 
 **Removed**
-* Share button for Facebook, Tumblr and Email
+* Share button for Facebook, Tumblr and Email (_Cuz who uses those...? You know?_)
 
 # 1.3.3 (Unpublished)
 [Download 1.3.3.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
