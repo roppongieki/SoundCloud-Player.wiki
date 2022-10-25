@@ -1,5 +1,6 @@
 ## Initially
 ![image](https://user-images.githubusercontent.com/24929259/197542325-d052fb91-7a17-4eb2-9283-f6bc9a71b0db.png)
+![image](https://user-images.githubusercontent.com/24929259/197774991-75363686-2371-43fe-878d-9ae08030dd65.png)
 
 
 ## When the user presses the buttons
