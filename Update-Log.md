@@ -1,5 +1,5 @@
 # 1.3.4
-Replaced & improved the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**).`
+Replaced the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**)` and **Improved**.
 
 **Added**
 * Green Screen
