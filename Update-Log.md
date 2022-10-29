@@ -1,31 +1,31 @@
 # 1.3.4
-Replaced the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**)` and **Improved**.
+Replaced the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**)` and **Improved**. ([#18](https://github.com/S4WA/SoundCloud-Player/issues/18))
 
 **Added**
-* Green Screen
+* Green Screen ([#19](https://github.com/S4WA/SoundCloud-Player/issues/19))
 
 **Removed**
-* Share button for Facebook, Tumblr and Email (_Cuz who uses those...? You know?_)
+* Share button for Facebook, Tumblr and Email ([80f4cb3](https://github.com/S4WA/SoundCloud-Player/commit/80f4cb32e12500a67ceee23e0caf20e7470ea6fe): _Cuz who uses those...? You know?_)
 
 # 1.3.3 (Unpublished)
 [Download 1.3.3.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
 
 
 **Added**
-* Fav/Unfav Shortcut
+* Fav/Unfav Shortcut ([#15](https://github.com/S4WA/SoundCloud-Player/issues/15))
 * Shifting Repeat Shortcut
 * Toggle Shuffle Shortcut
-* Disable Option for Dropdown Animation
-* Disable Option for Artwork
+* Disable Option for Dropdown Animation ([#13](https://github.com/S4WA/SoundCloud-Player/issues/13))
+* Disable Option for Artwork ([#9](https://github.com/S4WA/SoundCloud-Player/issues/9))
 
 **Improved**
 * Design for Settings Page
 
 **Fixed**
-* Minor Bugs
+* Minor Bugs ([#16](https://github.com/S4WA/SoundCloud-Player/issues/16))
 
 **Changed**
-* Now you can open a new sc tab by clicking audio buttons due to change of artwork function.
+* Now you can open a new sc tab by clicking audio buttons due to change of artwork function. ([#9](https://github.com/S4WA/SoundCloud-Player/issues/9))
 
 # 1.3.2
 
