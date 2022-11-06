@@ -6,6 +6,6 @@
 
 ![image](https://user-images.githubusercontent.com/24929259/197774991-75363686-2371-43fe-878d-9ae08030dd65.png)
 
-***
+## When the user presses the buttons
+![image](https://user-images.githubusercontent.com/24929259/200184068-b12202e7-5510-4d7e-8e37-ff58289cba62.png)
 
-![image](https://user-images.githubusercontent.com/24929259/198817823-364e8231-e782-40df-843b-d6f2b31351ad.png)
