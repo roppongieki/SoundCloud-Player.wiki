@@ -13,3 +13,4 @@
 * 3. [Use Green Screen](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#using-the-green-screen-soundcloud-player-embed)
 7. [Update Log](https://github.com/S4WA/soundcloud-player/wiki/Update-Logs)
 8. [This is how this extension works](https://github.com/S4WA/SoundCloud-Player/wiki/How-does-this-works%3F)
+9. [Contact Links](https://github.com/S4WA/SoundCloud-Player/wiki/Contact-Links)
