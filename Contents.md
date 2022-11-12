@@ -1,6 +1,6 @@
 1. [Wiki Home](https://github.com/S4WA/SoundCloud-Player/wiki)
 2. [Table of Contents](https://github.com/S4WA/SoundCloud-Player/wiki/Contents)
-3. [Contact Links](https://github.com/S4WA/SoundCloud-Player/wiki/Contact-Links)
+3. [Links](https://github.com/S4WA/SoundCloud-Player/wiki/Links)
 4. [How to Use](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use)
 * 1. [Main Page](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#how-to-use-soundcloud-player)
 * 2. [Instruction](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#instruction)
