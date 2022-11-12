@@ -2,7 +2,7 @@
 2. [Table of Contents](https://github.com/S4WA/SoundCloud-Player/wiki/Contents)
 3. [How to Use](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use)
 * 1. [Main Page](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#how-to-use-soundcloud-player)
-* 2. [Introduction](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#instruction)
+* 2. [Instruction](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#instruction)](https://github.com/S4WA/soundcloud-player/wiki/How-to-Use#instruction)
 4. [Feedback Form](https://github.com/S4WA/soundcloud-player/wiki/Feedback-Form)
 5. [Keyboard Shortcuts](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet)
 * 1. [Shortcuts In The Chrome Windows](https://github.com/S4WA/SoundCloud-Player/wiki/Keyboard-Shortcuts-Cheat-Sheet#in-the-chrome-windows)
