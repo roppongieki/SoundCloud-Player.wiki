@@ -1,0 +1,6 @@
+* [Wiki](https://github.com/S4WA/SoundCloud-Player/wiki)
+* [Ko-Fi](https://ko-fi.com/sawanese)
+* [Twitter](https://twitter.com/evildaimyoh)
+* [Google Form](https://forms.gle/EUhfFyrUan3CdVn26)
+* [Quick Tutorial Video](https://www.youtube.com/watch?v=hIJyF2u3-RY)
+* [Google Chrome ## WebStore](https://chrome.google.com/webstore/detail/soundcloud-player/oackhlcggjandamnkggpfhfjbnecefej)
