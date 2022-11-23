@@ -1,4 +1,6 @@
 # 1.3.5
+Migrated to the Web Extension.
+
 **Added**
 * Start Page Option
 * Dark Mode Automation ([#11](https://github.com/S4WA/SoundCloud-Player/issues/11))
