@@ -1,3 +1,11 @@
+# 1.3.5
+**Added**
+* Start Page Option
+* Dark Mode Automation
+**Fixed**
+* Couple minor bugs
+* The error: Unchecked runtime.lastError
+
 # 1.3.4
 Replaced the fundamental part of the code(**_`contents/contents.js`, `popup/init.js`, `popup/utils.js`, `popup/popup.js`, `popup/settings.js`_**) and **Improved**. ([#18](https://github.com/S4WA/SoundCloud-Player/issues/18), [#20](https://github.com/S4WA/SoundCloud-Player/issues/20))
 
