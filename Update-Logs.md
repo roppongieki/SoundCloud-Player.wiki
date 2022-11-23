@@ -1,7 +1,7 @@
 # 1.3.5
 **Added**
 * Start Page Option
-* Dark Mode Automation
+* Dark Mode Automation ([#11](https://github.com/S4WA/SoundCloud-Player/issues/11))
 
 **Fixed**
 * Couple minor bugs
