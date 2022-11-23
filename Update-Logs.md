@@ -2,6 +2,7 @@
 **Added**
 * Start Page Option
 * Dark Mode Automation
+
 **Fixed**
 * Couple minor bugs
 * The error: Unchecked runtime.lastError
