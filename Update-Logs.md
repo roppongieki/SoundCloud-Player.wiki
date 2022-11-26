@@ -1,3 +1,7 @@
+# 1.3.6 & 1.3.6.1
+Reversed to the Chrome API. Showing tracks on multiple window is stabilized/fixed.
+1.3.6.1 is just including patch for fixing minor bugs.
+
 # 1.3.5
 Migrated to the Web Extension.
 
