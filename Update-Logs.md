@@ -1,6 +1,9 @@
 # 1.3.6.2
 And reversed back to the Web Extension.
 
+**Added**
+* Simple Label
+
 # 1.3.6 & 1.3.6.1
 Reversed to the Chrome API. Showing tracks on multiple window is stabilized/fixed.
 1.3.6.1 is just including patch for fixing minor bugs.
