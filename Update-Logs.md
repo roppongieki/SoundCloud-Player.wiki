@@ -1,5 +1,5 @@
 # 1.3.6.2
-And reversed back to the Web Extension.
+Reversed back to the Web Extension but you won't notice the difference this time!!!
 
 **Added**
 * Simple Label
