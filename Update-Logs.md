@@ -1,3 +1,14 @@
+# 1.3.6.3 & 1.3.6.4
+Fixed.
+- Synchronization of mute icons
+- Repeat shortcut
+
+Added.
+- Feature to disable pop-out duplicates.
+- Feature to enable marquee in default theme.
+- Simple labels.
+- Breathing marquee (thanks [@apades](https://github.com/apades) !)
+
 # 1.3.6.2
 And reversed it back to the Web Extension again but you won't notice the difference this time!!!
 
