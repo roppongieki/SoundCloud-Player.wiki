@@ -40,7 +40,7 @@ Replaced the fundamental part of the code(**_`contents/contents.js`, `popup/init
 * Share button for Facebook, Tumblr and Email ([80f4cb3](https://github.com/S4WA/SoundCloud-Player/commit/80f4cb32e12500a67ceee23e0caf20e7470ea6fe): _Cuz who uses those...? You know?_)
 
 # 1.3.3 (Unpublished)
-[Download 1.3.3.zip](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
+[<s>Download 1.3.3.zip</s>](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.3)
 
 
 **Added**
