@@ -1,11 +1,10 @@
-# In the Chrome Window(s)
-Doesn't triggers if you run them in the pop out window.
+# In the Browser Window(s)
+Doesn't triggers if you run them inside of the pop out window.
 
 You can change the shortcut from ```chrome://extensions/shortcuts```
 
-Description | Key
--- | --
-Open the Popup | [CMD (_CTRL_)] + [SHIFT] + S
+![image](https://user-images.githubusercontent.com/24929259/205882401-21c9d6d5-4b93-40a2-9c53-97240dbf83b1.png)
+
 
 # Inside of the Extension Window
 You can't change them, **Nor** run them outside of the window.
