@@ -1,5 +1,7 @@
 # 1.3.7
 - Global Shortcut
+![image](https://user-images.githubusercontent.com/24929259/205882009-51464240-d669-4e02-85f4-47feb23fac73.png)
+
 
 # 1.3.6.3 & 1.3.6.4
 Fixed.
