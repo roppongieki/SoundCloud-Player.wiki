@@ -1,3 +1,6 @@
+# 1.3.7
+- Global Shortcut
+
 # 1.3.6.3 & 1.3.6.4
 Fixed.
 - Synchronization of mute icons
