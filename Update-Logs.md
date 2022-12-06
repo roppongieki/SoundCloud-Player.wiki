@@ -1,5 +1,6 @@
 # 1.3.7
 - Global Shortcut
+
 ![image](https://user-images.githubusercontent.com/24929259/205882009-51464240-d669-4e02-85f4-47feb23fac73.png)
 
 
