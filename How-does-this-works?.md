@@ -1,5 +1,5 @@
 ## First of all 
-Content Script (extension) only touches here. the control bar. All it does is just clicks the buttons with command from the popup/background.
+Content Script (extension) only touches here. the control bar. All it does is just clicks the buttons with command from the popup.js/background.js.
 ![image](https://user-images.githubusercontent.com/24929259/206818149-da9e19c5-90f4-4e2f-be0f-cc0ad7f0b691.png)
 
 ***
