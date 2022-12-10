@@ -27,4 +27,4 @@ Seek Forward | [ARROW RIGHT]
 Open SoundCloud Tab | Q
 
 # Note
-Those two are different thing. While the first one runs everywhere inside/outside of chrome window, Second one only runs inside of popup window.
+Those two are different thing. While the first one runs everywhere inside/outside (optional) of chrome window, Second one only runs inside of popup window.
