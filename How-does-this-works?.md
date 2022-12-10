@@ -14,3 +14,7 @@ Content script (extension) only touches here. the control bar. All it does is ju
 ## Last, when the user presses the buttons
 ![image](https://user-images.githubusercontent.com/24929259/200184068-b12202e7-5510-4d7e-8e37-ff58289cba62.png)
 
+## What is Content, Popup and Background Script?
+Content script runs inside of your soundcloud tab, Popup script only runs when you open the popup window (either use shortcut key or click the icon to open), Background script will run when you press the extension shortcut (or global shortcut).
+
+The background script will be inactive after a while if you were not using it.
