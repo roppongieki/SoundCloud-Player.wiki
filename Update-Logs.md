@@ -15,6 +15,14 @@
 
 This patch includes the following commits: [d1eadd6](https://github.com/S4WA/SoundCloud-Player/d1eadd612b3dfc7dd9d9dd2026f6e8259eb51344), [b5db419](https://github.com/S4WA/SoundCloud-Player/commit/b5db419647bb2653c0ad2fb4f42fd1f5215504a6), [bf75c49](https://github.com/S4WA/SoundCloud-Player/commit/bf75c49274e2327914058c01f7aa76a6137b269f)
 
+# 1.3.7.1 (Unpublished)
+**Updating Screenshots, CSS, Background.js**
+
+<img src="https://raw.githubusercontent.com/S4WA/SoundCloud-Player/9cacf0f521f8db43eae1b7052a7018fcf73441c2/img/1.png" width="30%" height="30%" />
+<img src="https://raw.githubusercontent.com/S4WA/SoundCloud-Player/9cacf0f521f8db43eae1b7052a7018fcf73441c2/img/2.png" width="30%" height="30%" />
+
+This patch includes the following commits: [bd1dee7](https://github.com/S4WA/SoundCloud-Player/commit/bd1dee7dc8641797f3f5df0dfe8bf1268b4d2d57), [9cacf0f](https://github.com/S4WA/SoundCloud-Player/commit/9cacf0f521f8db43eae1b7052a7018fcf73441c2), [ca6f28d](https://github.com/S4WA/SoundCloud-Player/commit/ca6f28d696dbc1def7848e9bc64a934ccf128988), [1c79a0f](https://github.com/S4WA/SoundCloud-Player/commit/1c79a0f2decdcddae61d11993cfb7bbc82b49d1c)
+
 # 1.3.7
 **Added**
 
