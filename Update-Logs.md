@@ -1,15 +1,34 @@
+# 1.3.8
+[Download Ver 1.3.8](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.8)
+
+**Upgraded**
+
+- jQuery (avoiding vulnerability)
+
+**Added**
+
+- Follow Button
+
+**Removed**
+
+- Darkmode Automation
+
+This patch includes the following commits: [d1eadd6](https://github.com/S4WA/SoundCloud-Player/d1eadd612b3dfc7dd9d9dd2026f6e8259eb51344), [b5db419](https://github.com/S4WA/SoundCloud-Player/commit/b5db419647bb2653c0ad2fb4f42fd1f5215504a6), [bf75c49](https://github.com/S4WA/SoundCloud-Player/commit/bf75c49274e2327914058c01f7aa76a6137b269f)
+
 # 1.3.7
+**Added**
+
 - Global Shortcut
 
 ![image](https://user-images.githubusercontent.com/24929259/205882009-51464240-d669-4e02-85f4-47feb23fac73.png)
 
 
 # 1.3.6.3 & 1.3.6.4
-Fixed.
+**Fixed**
 - Synchronization of mute icons
 - Repeat shortcut
 
-Added.
+**Added**
 - Feature to disable pop-out duplicates.
 - Feature to enable marquee in default theme.
 - Simple labels.
