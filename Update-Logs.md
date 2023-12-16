@@ -1,3 +1,16 @@
+# 1.3.9
+[Download version 1.3.9](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.9)
+
+But I won't change Twitter's name to X.
+
+**Fixed**
+
+- A bug that never displays the tracks user self has uploaded.
+
+- Grammar errors
+
+[54e5c06](https://github.com/S4WA/SoundCloud-Player/commit/54e5c06ace5b9707232888a3fcf626fcab556455), [7978c2a](https://github.com/S4WA/SoundCloud-Player/commit/7978c2ae48fc33d184d67f391112f5fd4affda31)
+
 # 1.3.8
 [Download Ver 1.3.8](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.8)
 
