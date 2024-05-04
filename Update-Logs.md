@@ -1,3 +1,10 @@
+# 1.3.9.1
+[Download version 1.3.9.1](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.9.1)
+
+¿Hola como estas? 
+
+Sorry it became slower. I'm busy to fix everything, but I fixed the bug that wasn't showing the track info.
+
 # 1.3.9
 [Download version 1.3.9](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.9)
 
