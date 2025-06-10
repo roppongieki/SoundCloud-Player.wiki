@@ -1,3 +1,12 @@
+# 1.4.0
+[Details](https://github.com/S4WA/SoundCloud-Player/commit/91f7cf1cf96b662adb4d70bdd5604c0acf9b664f) 
+
+[Download version 1.4.0](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.4.0)
+
+# 1.3.9.2
+[Fixed small things.](https://github.com/S4WA/SoundCloud-Player/commit/1244f06f583402e6b806644e25ec75fb8693f6a7)
+[Download version 1.3.9.2](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.9.2)
+
 # 1.3.9.1
 [Download version 1.3.9.1](https://github.com/S4WA/SoundCloud-Player/releases/tag/1.3.9.1)
 
