@@ -1,5 +1,5 @@
 ## How To Use SoundCloud Player
-1. Click the icon
+1. Pin and click the icon
 
 ![image](https://user-images.githubusercontent.com/24929259/196865218-51b4a4b6-5462-416c-b408-bbab28a34ed2.png)
 
