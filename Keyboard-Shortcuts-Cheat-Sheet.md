@@ -1,30 +1,20 @@
-# Extension's Shortcuts
-Doesn't triggers if you run them inside of the pop out window.
+# Extension Shortcuts: Popup vs Global
+This page explains the two types of keyboard shortcuts in Chrome extensions.
 
-You can change the shortcut from ```chrome://extensions/shortcuts```
+## 1. Shortcuts in Popup Window
+
+- Only work when the extension's popup window is open and active.
+- Behave like normal key presses inside that small popup window.
+- Stop working immediately once the popup closes.
+
+<img width="386" height="575" alt="image" src="https://github.com/user-attachments/assets/6828cb01-0955-4e0d-ad9d-fb0b1afe3c06" />
+
+_You can modify each in the settings page._
+
+# Shortcuts outside of the extension's scope
+
+- Configured at `chrome://extensions/shortcuts`.
+- Work anywhere in Chrome, even if the popup is closed.
+- Can launch extension features, open the popup, or send commands to web pages.
 
 ![image](https://user-images.githubusercontent.com/24929259/205882401-21c9d6d5-4b93-40a2-9c53-97240dbf83b1.png)
-
-
-# Shortcuts in Popup Window
-You can't change them, **Nor** run them outside of the window.
-
-![image](https://user-images.githubusercontent.com/24929259/197396823-d154ef91-ca7a-4857-9dff-0ff833fed52b.png)
-
-Description | Keys
--- | --
-Play or Pause | [SPACE]
-Fav/Unfav the Track | L
-Increase Volume | [SHIFT] + [ARROW UP]
-Decrease Volume | [SHIFT] + [ARROW DOWN]
-Mute Volume | M
-Repeat (One, All, None) | [SHIFT] + L
-Toggle Shuffle | [SHIFT] + S
-Previous Track | [SHIFT] + [ARROW LEFT]
-Next Track | [SHIFT] + [ARROW RIGHT]
-Seek Backward | [ARROW LEFT]
-Seek Forward | [ARROW RIGHT]
-Open SoundCloud Tab | Q
-
-# Note
-Those two are different thing. While the first one runs everywhere inside/outside (optional) of chrome window, Second one only runs inside of popup window.
