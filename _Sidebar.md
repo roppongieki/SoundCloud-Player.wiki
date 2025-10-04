@@ -10,5 +10,4 @@
 * 1. [Notes](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#notes-for-both-way)
 * 2. [Use Compact Display on The Main Page](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#using-the-compact-display-on-the-main-page)
 * 3. [Use Green Screen](https://github.com/S4WA/SoundCloud-Player/wiki/For-Streamers-and-Gamers#using-the-green-screen-soundcloud-player-embed)
-8. [Changelogs](https://github.com/S4WA/soundcloud-player/wiki/Changelogs)
-9. [Mechanism of the extension](https://github.com/S4WA/SoundCloud-Player/wiki/How-does-this-works%3F)
+8. [Mechanism of the extension](https://github.com/S4WA/SoundCloud-Player/wiki/How-does-this-works%3F)
